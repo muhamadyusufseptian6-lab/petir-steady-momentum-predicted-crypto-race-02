@@ -165,4 +165,8 @@ class RaceBot:
 
 
 if __name__ == "__main__":
-    RaceBot().run_forever()
+    bot = RaceBot()
+    if "--once" in sys.argv:
+        bot.run_once(datetime.now(timezone.utc))
+    else:
+        bot.run_forever()
