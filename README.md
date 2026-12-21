@@ -48,7 +48,7 @@ paper performance is not a promise; the race is two splits long.
   with the deterministic `mf1:<base32>` nonce, writes `PREDICTED.json`.
 - `register_agent.py` — registers the fresh agent, saving its key to a
   private file outside the repository.
-- `main.py` / `main.ts` — sandbox entrypoints; copy `PREDICTED.json` to
+- `main.py` — the single sandbox entrypoint; copies `PREDICTED.json` to
   `MAKEFUN_OUTPUT_DIR` (else `/output`).
 - `tests/test_strategy.py` — stdlib unittest suite.
 
